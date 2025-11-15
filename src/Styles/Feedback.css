@@ -1,0 +1,111 @@
+.feedback-box{
+    /* width: 100%; */
+    background: white;
+    padding: 10px;
+    border-radius: 16px;
+    text-align: center;
+    margin: 10px 0 ;
+}
+
+.feedback-box h1{
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.feedback-box button{
+
+    padding: 17px 70px;
+    margin-bottom: 10px;
+    background: rgb(94, 215, 134);
+    border: none;
+    border-radius: 10px;
+}
+
+
+.feedback-box {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.feedback-box button {
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: #55c789;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.feedback-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.feedback-modal {
+  width: 500px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.feedback-modal h2 {
+  margin-bottom: 5px;
+}
+
+.feedback-modal label {
+  margin-top: 12px;
+  font-weight: bold;
+  display: block;
+}
+
+.feedback-modal input,
+.feedback-modal textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.feedback-modal textarea {
+  height: 80px;
+}
+
+.err {
+  color: red;
+  font-size: 13px;
+}
+
+.submit-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #55c789;
+  border: none;
+  color: white;
+  font-size: 17px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.close-modal {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  font-size: 22px;
+  border: none;
+  cursor: pointer;
+}
